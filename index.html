@@ -10,24 +10,30 @@
 <meta property="og:description" content="Tiny Bud Adventures and 7 of Hearts.">
 <meta property="og:url" content="https://h3games.github.io/">
 <meta property="og:image" content="https://h3games.github.io/icon_512.png">
-<meta name="theme-color" content="#05090b">
+<meta name="theme-color" content="#f6f3ec">
 <link rel="icon" href="icon_512.png">
 <link rel="preload" href="assets/grandstander-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
+<body class="home">
 
-<main>
-  <section class="bud-world" id="tiny-bud">
-    <header class="site-head wrap">
-    <a class="brand" href="./">H-Cube Inc</a>
-    <nav aria-label="Main">
-      <a href="#tiny-bud">Tiny Bud</a>
-      <a href="#seven-of-hearts">7 of Hearts</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-    <div class="bud-stage wrap">
+<header class="site-head wrap">
+  <a class="brand" href="./">H-Cube Inc</a>
+  <nav aria-label="Main"><a href="mailto:hcube.ca@gmail.com">Contact us</a></nav>
+</header>
+
+<main class="tiles wrap">
+  <section class="tile bud-tile" aria-labelledby="bud-title">
+    <div class="tile-body">
+      <h1 id="bud-title"><img class="logo" src="assets/tiny-bud-logo.png" width="455" height="205" alt="Tiny Bud Adventures"></h1>
+      <p class="premise">Tiny Bud’s parents are missing, and he is setting out to find them.</p>
+      <ul class="tags"><li>24 levels</li><li>Plays offline</li><li>Touch controls</li></ul>
+      <div class="actions">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.hcube.tinybud" target="_blank" rel="noopener">Get it on Google Play</a>
+        <a class="quiet" href="tiny-bud-privacy.html">Privacy policy</a>
+      </div>
+    </div>
+    <div class="stage">
       <svg class="bud" viewBox="-24 -12 636 624" role="img" aria-label="Tiny Bud, a fuzzy yellow creature with one big eye">
         <image href="assets/bud.png" x="-48" y="-48" width="696" height="696"/>
         <circle cx="368" cy="260" r="137" fill="#cc9a00"/>
@@ -38,53 +44,33 @@
           <circle cx="423" cy="229" r="13" fill="#fff"/>
         </g>
       </svg>
-      <div class="bud-copy">
-        <h1><img class="logo" src="assets/tiny-bud-logo.png" width="455" height="205" alt="Tiny Bud Adventures"></h1>
-        <p class="premise">Tiny Bud’s parents are missing, and he is setting out to find them.</p>
-        <p class="detail">A platformer about courage and hope, with spikes, cannons and enemies that walk and jump between you and the next level.</p>
-        <div class="actions">
-          <a class="btn" href="https://play.google.com/store/apps/details?id=com.hcube.tinybud" target="_blank" rel="noopener">Get it on Google Play</a>
-          <a class="quiet" href="tiny-bud-privacy.html">Privacy policy</a>
-        </div>
-      </div>
     </div>
     <div class="ground" aria-hidden="true"></div>
   </section>
 
-  <div class="facts">
-    <ul class="wrap">
-      <li><b>24 levels</b><span>Each one made by hand.</span></li>
-      <li><b>Touch controls</b><span>Simple to pick up on a phone.</span></li>
-      <li><b>Plays offline</b><span>Keep going without a connection.</span></li>
-      <li><b>Part 1</b><span>The first chapter of a planned series.</span></li>
-    </ul>
-  </div>
-
-  <section class="hearts" id="seven-of-hearts">
-    <div class="wrap">
-      <div>
-        <h2>7 of Hearts</h2>
-        <p class="aka">Laal Paan Satti</p>
-        <p class="body">A card game for one player against computer opponents. Choose your player names, avatars and theme, and track your scores. In-game coins can’t be bought and have no money value.</p>
-        <p><span class="soon">Coming soon to Android</span></p>
+  <section class="tile hearts" aria-labelledby="hearts-title">
+    <div class="tile-body">
+      <h2 id="hearts-title">7 of Hearts</h2>
+      <p class="aka">Laal Paan Satti</p>
+      <p class="premise">A card game for one player against computer opponents.</p>
+      <div class="actions">
+        <span class="soon">Coming soon to Android</span>
         <a class="quiet" href="7-of-hearts-privacy.html">Privacy policy</a>
       </div>
-      <ul class="run" aria-label="Hearts from five to nine, with the seven in the middle">
-        <li class="card" style="--r:-10deg;--y:22px"><i>5</i></li>
-        <li class="card" style="--r:-5deg;--y:6px"><i>6</i></li>
-        <li class="card seven" style="--r:0deg;--y:-10px"><i>7</i></li>
-        <li class="card" style="--r:5deg;--y:6px"><i>8</i></li>
-        <li class="card" style="--r:10deg;--y:22px"><i>9</i></li>
-      </ul>
     </div>
+    <ul class="run" aria-label="Hearts from five to nine, with the seven in the middle">
+      <li class="card" style="--r:-10deg;--y:18px"><i>5</i></li>
+      <li class="card" style="--r:-5deg;--y:5px"><i>6</i></li>
+      <li class="card seven" style="--r:0deg;--y:-8px"><i>7</i></li>
+      <li class="card" style="--r:5deg;--y:5px"><i>8</i></li>
+      <li class="card" style="--r:10deg;--y:18px"><i>9</i></li>
+    </ul>
   </section>
 </main>
 
-<footer class="site-foot" id="contact">
-  <div class="wrap">
-    <p><strong>H-Cube Inc</strong><span>Toronto, ON, Canada</span></p>
-    <p><strong>Questions or feedback?</strong><span><a href="mailto:hcube.ca@gmail.com">hcube.ca@gmail.com</a></span></p>
-  </div>
+<footer class="site-foot wrap">
+  <span>H-Cube Inc, Toronto, ON, Canada</span>
+  <a href="mailto:hcube.ca@gmail.com">hcube.ca@gmail.com</a>
 </footer>
 
 <script>
