@@ -38,6 +38,8 @@ a:focus-visible{outline:3px solid var(--heart);outline-offset:3px}
 .tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;list-style:none;margin:0;padding:0}
 .tags li{font-size:.85rem;font-weight:600;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:2px 12px}
 .btn{display:inline-block;background:var(--fur);color:#1b1600;text-shadow:none;font:800 1.08rem/1 Grandstander,sans-serif;text-decoration:none;padding:14px 24px;border-radius:999px;box-shadow:0 4px 0 #8f6f00;transition:transform .08s,box-shadow .08s}
+.buttons{display:flex;flex-direction:column;gap:10px;width:min(100%,300px)}
+.buttons .btn{text-align:center}
 .btn:hover{transform:translateY(-1px);box-shadow:0 5px 0 #8f6f00}
 .btn:active{transform:translateY(3px);box-shadow:0 1px 0 #8f6f00}
 .stage{flex:1;min-height:56px;position:relative}
